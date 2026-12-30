@@ -1,0 +1,4737 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1880d069-ac73-4bbf-9667-84c44c603bcd")
+	(paper "A4")
+	(lib_symbols
+		(symbol "lamp:GW_JTLPS1_EM-KKLL-XX57-1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "footprint:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C5220765"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C5220765"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GW_JTLPS1_EM-KKLL-XX57-1_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.778) (xy 1.27 0) (xy -1.27 -1.778) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 2.286 3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.778) (xy 1.27 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 1.524) (xy 3.302 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.048 4.318) (xy 2.032 3.81) (xy 2.54 3.302) (xy 3.048 4.318)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.064 3.302) (xy 3.048 2.794) (xy 3.556 2.286) (xy 4.064 3.302)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lamp:SM02B-GHS-TB(LF)(SN)"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U33"
+				(at 8.89 2.5401 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SM02B-GHS-TB(LF)(SN)"
+				(at 8.89 0.0001 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "footprint:CONN-SMD_SM02B-GHS-TB-LF-SN"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/SM02B-GHS-TB%28LF%29%28SN%29/207058.html"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C189893"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C189893"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SM02B-GHS-TB(LF)(SN)_0_1"
+				(rectangle
+					(start -2.54 5.08)
+					(end 7.62 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -1.27 3.81)
+					(radius 0.381)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 2.54 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 -5.08 90)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 7.62 270)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SM02B-GHS-TB(LF)(SN)_1_1"
+				(text "+"
+					(at 0 2.794 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lamp:SMBJ40A-C114003"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SMBJ40A-C114003"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "footprint:SMB_L4.6-W3.6-LS5.3-RD"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/SMBJ40A-C114003/115242.html"
+				(at -2.286 0.127 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C114003"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C114003"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SMBJ40A-C114003_0_1"
+				(polyline
+					(pts
+						(xy -2.286 2.286) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.254 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.524) (xy -1.27 0) (xy 1.27 1.778) (xy 1.27 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "C"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "8 series of 4 parallel LEDs, total LEDs: 32"
+		(exclude_from_sim no)
+		(at 219.71 17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8a1e56b8-9b8e-4302-b8f6-2c127af57fad")
+	)
+	(junction
+		(at 85.09 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "049591cb-413f-4a09-a94b-2e00476a2ace")
+	)
+	(junction
+		(at 85.09 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "05b43b68-aabc-4e90-817a-2bee960c208e")
+	)
+	(junction
+		(at 85.09 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06f834c2-e756-414e-99c3-f970452eb9a0")
+	)
+	(junction
+		(at 73.66 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "07e234a4-e076-4f0f-bae1-47d116bc6003")
+	)
+	(junction
+		(at 97.79 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0a34804a-bd4e-4b40-bbb5-32ee04988768")
+	)
+	(junction
+		(at 97.79 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0cfda33e-49f6-4fcb-be87-6f908e54125b")
+	)
+	(junction
+		(at 85.09 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "11bbbc4c-29ac-44c0-90eb-f6379f0530e9")
+	)
+	(junction
+		(at 85.09 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "143440a6-ab24-4c98-b805-f05410056834")
+	)
+	(junction
+		(at 97.79 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22793ec5-ec0a-4aa3-82f1-04062b11fb28")
+	)
+	(junction
+		(at 85.09 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "23429f0d-9972-48f6-ab00-3e90365acc36")
+	)
+	(junction
+		(at 73.66 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26d234d5-3da4-4ac7-9767-88bd4a954df8")
+	)
+	(junction
+		(at 73.66 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "29f679f4-94e8-40f3-a6c9-b0902962c987")
+	)
+	(junction
+		(at 85.09 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3cd2a4aa-7cdd-400a-935f-312480b6a7a7")
+	)
+	(junction
+		(at 85.09 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3cf97873-7863-4e9f-99c3-f564837700cd")
+	)
+	(junction
+		(at 85.09 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3df7d8a2-3841-4678-b8e0-9bf846893611")
+	)
+	(junction
+		(at 97.79 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4395cba2-9cb9-48a8-83ed-ec9d19545d8f")
+	)
+	(junction
+		(at 97.79 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4eb89499-ef3e-49ed-b508-b74f4f8d251b")
+	)
+	(junction
+		(at 73.66 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4fa85c64-53ac-4d55-8b3e-a543ef66aeef")
+	)
+	(junction
+		(at 152.4 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4fe2a932-1c3b-426a-97e5-c49bdcd2919a")
+	)
+	(junction
+		(at 97.79 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5125ad6a-6b23-4064-a780-d383813360ec")
+	)
+	(junction
+		(at 85.09 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "546c558d-d7ca-44af-b0ee-efc5aa2a2294")
+	)
+	(junction
+		(at 73.66 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "69f431b7-5db1-4413-8c2b-f22ef1cafd48")
+	)
+	(junction
+		(at 85.09 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "76831c10-571a-424a-abfd-c1bd623453c0")
+	)
+	(junction
+		(at 85.09 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "78b2fb7c-b677-4366-b7c9-a64ce423570e")
+	)
+	(junction
+		(at 73.66 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7a995b7f-6323-40dc-b160-07f4537135f6")
+	)
+	(junction
+		(at 97.79 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "829ac9d9-5e22-42dc-a553-add868d491a3")
+	)
+	(junction
+		(at 73.66 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8568cc20-82f5-409d-9374-3723485084b2")
+	)
+	(junction
+		(at 97.79 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "86293b6d-8c36-4d33-80c2-ea5729dd1d4b")
+	)
+	(junction
+		(at 97.79 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8758e682-a005-483e-a01a-c78199c472f8")
+	)
+	(junction
+		(at 97.79 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c6d0d2d-61b8-49df-9e35-c3932968e07a")
+	)
+	(junction
+		(at 97.79 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e06d937-b1d7-4329-b83b-a846c7131216")
+	)
+	(junction
+		(at 73.66 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91dc17b4-ffa2-459d-90c7-454d9282d541")
+	)
+	(junction
+		(at 97.79 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "92b6055b-b5d7-4b71-9385-c84124c57287")
+	)
+	(junction
+		(at 97.79 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9de5e4bb-4fec-45b6-8a71-26cc6a40fae0")
+	)
+	(junction
+		(at 73.66 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a3033b01-bd3e-4af8-8262-ddf92851715c")
+	)
+	(junction
+		(at 73.66 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a3ba855c-8cd2-4309-89e1-ba006b11b980")
+	)
+	(junction
+		(at 152.4 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6408ad3-b18e-4791-b915-32be04b0800a")
+	)
+	(junction
+		(at 97.79 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab953bc5-58a1-4860-ac24-ddd83fcaeff4")
+	)
+	(junction
+		(at 85.09 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd64cafc-f8c0-462c-ad29-ce426f7c4bb3")
+	)
+	(junction
+		(at 85.09 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cbdf284a-6fd5-457c-a7b3-513100335347")
+	)
+	(junction
+		(at 73.66 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cead774b-fb45-478c-aa4f-9a240eaf7e6f")
+	)
+	(junction
+		(at 85.09 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cfcd6211-2e1c-4cd6-b33b-c3c7f8758ced")
+	)
+	(junction
+		(at 73.66 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d543c3e5-b3dc-46b3-bb49-f9c6c2e19fe7")
+	)
+	(junction
+		(at 73.66 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9233d92-41b1-4122-92fa-5218a090580c")
+	)
+	(junction
+		(at 73.66 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de826585-d90b-4055-a927-2faed6233009")
+	)
+	(junction
+		(at 73.66 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec3faead-a719-4560-ab2b-1db8eaa53265")
+	)
+	(junction
+		(at 85.09 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ede2ca09-484b-4377-86d9-cf986d735de0")
+	)
+	(junction
+		(at 97.79 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f80e7820-119d-457c-a1c2-0a9b1bfe2685")
+	)
+	(junction
+		(at 97.79 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f853fe8e-e9b8-40f0-8b9f-96ab55857e4a")
+	)
+	(junction
+		(at 73.66 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd2df8cd-e27b-4d2f-8438-69518a357c49")
+	)
+	(no_connect
+		(at 172.72 25.4)
+		(uuid "1cb677d7-6dbe-4230-be56-754ff4fdbb82")
+	)
+	(no_connect
+		(at 172.72 38.1)
+		(uuid "b62cd95d-bebd-4d43-adff-f4d2d9734c25")
+	)
+	(wire
+		(pts
+			(xy 85.09 62.23) (xy 97.79 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05104b86-3f44-4177-a164-87174926ff1e")
+	)
+	(wire
+		(pts
+			(xy 85.09 91.44) (xy 97.79 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06e451f2-a483-47c6-b6ac-08822fe35e70")
+	)
+	(wire
+		(pts
+			(xy 63.5 167.64) (xy 73.66 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07de85e1-e12f-4826-8c32-0372e2480a01")
+	)
+	(wire
+		(pts
+			(xy 85.09 101.6) (xy 97.79 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b01ae67-f80d-480d-a011-bd77b8558cfd")
+	)
+	(wire
+		(pts
+			(xy 73.66 91.44) (xy 85.09 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15fdba11-40f7-4a8b-bbb1-43e170c4b1ca")
+	)
+	(wire
+		(pts
+			(xy 152.4 36.83) (xy 152.4 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f9584a2-b256-40bb-9e37-788879797b96")
+	)
+	(wire
+		(pts
+			(xy 62.23 101.6) (xy 73.66 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21175c02-76a2-4794-9f1f-433ffb7d85a2")
+	)
+	(wire
+		(pts
+			(xy 162.56 33.02) (xy 157.48 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "253c9b7a-1030-4e6c-a79c-4ad1011d02cb")
+	)
+	(wire
+		(pts
+			(xy 62.23 62.23) (xy 73.66 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28dd153a-9854-489f-a841-d2e91dad8f3c")
+	)
+	(wire
+		(pts
+			(xy 62.23 120.65) (xy 73.66 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c986acf-8a26-413c-af52-0f4f4dcf7752")
+	)
+	(wire
+		(pts
+			(xy 62.23 72.39) (xy 73.66 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3098b552-5ff3-4f76-952c-cb6a91fb40b2")
+	)
+	(wire
+		(pts
+			(xy 73.66 139.7) (xy 85.09 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31dd4c3a-e64b-4b6c-a658-9b97c8b995da")
+	)
+	(wire
+		(pts
+			(xy 73.66 130.81) (xy 85.09 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36c44165-c2ed-419b-be58-ce69e1bf9435")
+	)
+	(wire
+		(pts
+			(xy 85.09 139.7) (xy 97.79 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "385b78e2-e20f-46df-8eb1-ef3518306bf8")
+	)
+	(wire
+		(pts
+			(xy 97.79 26.67) (xy 152.4 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f10fe99-d878-44f7-98bd-85203072add1")
+	)
+	(wire
+		(pts
+			(xy 97.79 54.61) (xy 97.79 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4368b7e9-9e3e-49ea-b3c9-9ee29db4697a")
+	)
+	(wire
+		(pts
+			(xy 157.48 26.67) (xy 152.4 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46af2dc2-184b-4c75-ad87-1eb0b65e250c")
+	)
+	(wire
+		(pts
+			(xy 73.66 54.61) (xy 85.09 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cb319f6-9f43-43c6-8a14-e8b1cd503fca")
+	)
+	(wire
+		(pts
+			(xy 157.48 33.02) (xy 157.48 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52023488-b665-4ed6-be66-89084199e4d5")
+	)
+	(wire
+		(pts
+			(xy 85.09 44.45) (xy 97.79 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53816edf-447b-4f6c-b477-734683304c7c")
+	)
+	(wire
+		(pts
+			(xy 85.09 130.81) (xy 97.79 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cfbc371-8dd5-49e8-ba63-27d6f4b10db5")
+	)
+	(wire
+		(pts
+			(xy 62.23 130.81) (xy 73.66 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f864c33-ad91-4891-8499-ce86db5b2b06")
+	)
+	(wire
+		(pts
+			(xy 63.5 157.48) (xy 73.66 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "624bf7e8-0825-4b8f-b2cf-6cc8b44acabe")
+	)
+	(wire
+		(pts
+			(xy 97.79 72.39) (xy 97.79 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64898f4a-67b3-4860-90dc-103423994fc9")
+	)
+	(wire
+		(pts
+			(xy 62.23 149.86) (xy 73.66 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68e49a5e-2ba9-4870-b762-96d43c4d19af")
+	)
+	(wire
+		(pts
+			(xy 157.48 30.48) (xy 157.48 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e40c080-9322-4c1e-8b0f-0c620dfe701c")
+	)
+	(wire
+		(pts
+			(xy 162.56 30.48) (xy 157.48 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "754779a5-b1fc-4268-b314-dfbc9de8789a")
+	)
+	(wire
+		(pts
+			(xy 73.66 62.23) (xy 85.09 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76060ec4-2da4-429a-98f0-72ec94485cf3")
+	)
+	(wire
+		(pts
+			(xy 73.66 81.28) (xy 85.09 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cf93e87-14de-49ac-8cc3-af3eae9397fb")
+	)
+	(wire
+		(pts
+			(xy 85.09 157.48) (xy 97.79 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f08486d-9a7c-4a19-9961-4842802cf95c")
+	)
+	(wire
+		(pts
+			(xy 85.09 54.61) (xy 97.79 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f2a298f-6c16-48d6-a33c-1d264f9f3287")
+	)
+	(wire
+		(pts
+			(xy 73.66 44.45) (xy 85.09 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "838f3660-7340-49bf-b51e-60afac822198")
+	)
+	(wire
+		(pts
+			(xy 97.79 130.81) (xy 97.79 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85453db1-3deb-4089-9b0a-a6083a500626")
+	)
+	(wire
+		(pts
+			(xy 73.66 72.39) (xy 85.09 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87eda3d5-cee2-48b9-9050-ee543b2c5357")
+	)
+	(wire
+		(pts
+			(xy 62.23 26.67) (xy 97.79 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "887d75e5-01c6-4002-a91b-1966e7e0a31e")
+	)
+	(wire
+		(pts
+			(xy 97.79 111.76) (xy 97.79 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b36482f-5a53-4727-b18b-c7916c3f5805")
+	)
+	(wire
+		(pts
+			(xy 62.23 44.45) (xy 73.66 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "933d83da-38cd-4baa-a558-cd32af46c08b")
+	)
+	(wire
+		(pts
+			(xy 62.23 111.76) (xy 73.66 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9342e900-ceed-4611-b5ee-b78f0fe9da31")
+	)
+	(wire
+		(pts
+			(xy 157.48 36.83) (xy 152.4 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "981d5bc3-89a5-4c15-8eb1-ab1f0cb093c6")
+	)
+	(wire
+		(pts
+			(xy 62.23 91.44) (xy 73.66 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99fe1364-f3dd-4f3e-93fb-d9843b53f31d")
+	)
+	(wire
+		(pts
+			(xy 97.79 91.44) (xy 97.79 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a03951f1-8c4f-4396-9e82-a176a6e68c17")
+	)
+	(wire
+		(pts
+			(xy 62.23 81.28) (xy 73.66 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2426341-e161-4873-a217-044aee18b10f")
+	)
+	(wire
+		(pts
+			(xy 73.66 120.65) (xy 85.09 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3224a1f-d4d7-4142-902a-53c491ac77f1")
+	)
+	(wire
+		(pts
+			(xy 62.23 54.61) (xy 73.66 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa161fe0-83c4-4e5f-b7bb-a404027b9ddc")
+	)
+	(wire
+		(pts
+			(xy 73.66 111.76) (xy 85.09 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abe757f2-c35a-4690-a6ef-73670e35633f")
+	)
+	(wire
+		(pts
+			(xy 85.09 120.65) (xy 97.79 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1ed5399-ad21-4863-ad42-bb21b94eca56")
+	)
+	(wire
+		(pts
+			(xy 73.66 167.64) (xy 85.09 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf97264a-98ad-4e9d-b13a-084d247e22ef")
+	)
+	(wire
+		(pts
+			(xy 97.79 36.83) (xy 97.79 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3535150-3f6e-439b-ab3a-22c0fed231b3")
+	)
+	(wire
+		(pts
+			(xy 85.09 167.64) (xy 97.79 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb16137d-fb15-43da-8253-c54a6515b296")
+	)
+	(wire
+		(pts
+			(xy 73.66 157.48) (xy 85.09 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3075ee8-7024-4df9-8512-6d04cd025d48")
+	)
+	(wire
+		(pts
+			(xy 73.66 149.86) (xy 85.09 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4725766-ecf7-4be2-83d9-0135637fc34b")
+	)
+	(wire
+		(pts
+			(xy 62.23 139.7) (xy 73.66 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5f651c7-9773-47f8-9617-ef1590cb8c4d")
+	)
+	(wire
+		(pts
+			(xy 85.09 72.39) (xy 97.79 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9e9d724-1366-4097-a96b-62833d9e60fb")
+	)
+	(wire
+		(pts
+			(xy 62.23 36.83) (xy 97.79 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc0719cb-e42d-4f52-9cfe-2ce332bcb5cc")
+	)
+	(wire
+		(pts
+			(xy 97.79 149.86) (xy 97.79 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dca4838f-9ed0-4b67-8052-83f60f48f600")
+	)
+	(wire
+		(pts
+			(xy 85.09 81.28) (xy 97.79 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd382ea6-4969-4504-b7f1-5e641d293f70")
+	)
+	(wire
+		(pts
+			(xy 73.66 101.6) (xy 85.09 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e462f013-f871-45fe-90e0-8b253f7221c8")
+	)
+	(wire
+		(pts
+			(xy 85.09 111.76) (xy 97.79 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e687b003-adcc-470f-9a5e-0ec1dbc02329")
+	)
+	(wire
+		(pts
+			(xy 85.09 149.86) (xy 97.79 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0644f18-49c6-4f5b-9a24-713122377b08")
+	)
+	(wire
+		(pts
+			(xy 152.4 167.64) (xy 97.79 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f89f972d-7d13-483b-827b-bd08de6e5942")
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 63.5 162.56 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "01eb54cf-21eb-4fed-acae-81d50907f3d3")
+		(property "Reference" "U28"
+			(at 68.58 162.0519 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 68.58 164.5919 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 53.34 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 63.627 160.274 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef082a29-a1dc-44b1-928c-3a6af9a5c7e5")
+		)
+		(pin "2"
+			(uuid "8f18d6bd-c17d-40b5-8544-f2e53b2e05ec")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 85.09 106.68 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0d4aa33d-6ea4-40c0-b1bb-f9d32ca9c635")
+		(property "Reference" "U14"
+			(at 90.17 106.1719 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 90.17 108.7119 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 74.93 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 85.217 104.394 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 85.09 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 85.09 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7915cd21-dfe2-4cd2-89dc-d9b5eaec33be")
+		)
+		(pin "2"
+			(uuid "446008d0-7fce-4d29-abea-7b4992e7e484")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 73.66 125.73 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0fda2975-53cf-4067-b390-d14c27211d28")
+		(property "Reference" "U19"
+			(at 78.74 125.2219 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 78.74 127.7619 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 63.5 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 73.787 123.444 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 73.66 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a65c8b2-bb46-40fd-8e4c-a137a57a3fab")
+		)
+		(pin "2"
+			(uuid "70f6d1ae-880b-4673-bacc-a48b162557c6")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 73.66 144.78 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "25c16e0d-be19-44f8-ab68-9ee7f0f76ee4")
+		(property "Reference" "U23"
+			(at 78.74 144.2719 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 78.74 146.8119 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 63.5 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 73.787 142.494 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 73.66 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "05282a25-7d7a-4543-9314-ee512f6f050a")
+		)
+		(pin "2"
+			(uuid "0225947e-3dcd-4bd8-bb64-516d154770c9")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 62.23 49.53 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2a7c0301-dcb1-42e3-b0db-6117bd18849c")
+		(property "Reference" "U4"
+			(at 67.31 49.0219 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 67.31 51.5619 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 52.07 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 62.357 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 62.23 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d735d1d-c205-4b9f-821c-e6d388216719")
+		)
+		(pin "2"
+			(uuid "91b070b8-3402-4fd3-88dc-4d5ee9a6d1d0")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 85.09 125.73 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4153bba9-4964-4b2c-9cc6-17adcb035533")
+		(property "Reference" "U18"
+			(at 90.17 125.2219 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 90.17 127.7619 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 74.93 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 85.217 123.444 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 85.09 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 85.09 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb854832-7bb2-4e08-ae17-80a8256c046f")
+		)
+		(pin "2"
+			(uuid "1e0be115-0bed-4fee-9ca1-61c77cb94c4d")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 62.23 106.68 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4d4c1126-7d4a-4065-9bc3-dbaad8976351")
+		(property "Reference" "U16"
+			(at 67.31 106.1719 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 67.31 108.7119 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 52.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 62.357 104.394 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 62.23 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f088ab8-7d34-4596-bdf5-9e05b01d5456")
+		)
+		(pin "2"
+			(uuid "5faf8157-94f4-4025-a622-b57bff0d13d8")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 97.79 125.73 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "627a66f5-015e-4482-abb8-51a1deb1d6f1")
+		(property "Reference" "U17"
+			(at 102.87 125.2219 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 102.87 127.7619 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 87.63 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 97.917 123.444 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 97.79 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1d40cc34-6f22-4a73-89a6-b8383450774d")
+		)
+		(pin "2"
+			(uuid "5d89c67a-9edf-440e-991f-78dd814db216")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 62.23 31.75 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "663c5160-3756-408c-afd5-c55971005043")
+		(property "Reference" "U32"
+			(at 67.31 31.2419 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 67.31 33.7819 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 52.07 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 62.357 29.464 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 62.23 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d16815f-8f16-4835-81b6-75c49c3764fe")
+		)
+		(pin "2"
+			(uuid "9bcbc024-0725-4f27-94f7-a665f465d67d")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 62.23 144.78 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "68576572-9dbb-4d4e-8622-866d6cfda768")
+		(property "Reference" "U24"
+			(at 67.31 144.2719 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 67.31 146.8119 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 52.07 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 62.357 142.494 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 62.23 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e10908ed-30cb-427f-b593-4d505933682a")
+		)
+		(pin "2"
+			(uuid "9828a7e7-c686-4eb5-82c4-32d484e049b1")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 73.66 162.56 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ff42ab2-8c4c-41d0-9c02-b220abef846b")
+		(property "Reference" "U27"
+			(at 78.74 162.0519 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 78.74 164.5919 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 73.787 160.274 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 73.66 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06bc1cf8-387c-4e28-b5d7-209c6908372d")
+		)
+		(pin "2"
+			(uuid "26c29cfa-4b1c-44a5-9cab-a5229edaa47b")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:SMBJ40A-C114003")
+		(at 152.4 31.75 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "703d3090-4939-4c70-910f-733ecd1ace78")
+		(property "Reference" "D1"
+			(at 156.21 29.9719 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMBJ40A-C114003"
+			(at 156.21 32.5119 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:SMB_L4.6-W3.6-LS5.3-RD"
+			(at 142.24 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/SMBJ40A-C114003/115242.html"
+			(at 152.527 29.464 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C114003"
+			(at 152.4 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6daeb79-350d-404e-b141-3a1a25732c9f")
+		)
+		(pin "2"
+			(uuid "dad8f68b-b82d-4497-abcf-7158e6ae768b")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 85.09 162.56 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "719c6d67-1020-4bbc-a400-fe957083e476")
+		(property "Reference" "U26"
+			(at 93.98 163.322 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 91.948 163.576 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 74.93 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 85.217 160.274 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 85.09 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 85.09 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4abd745c-badf-481e-a711-98db68db95ed")
+		)
+		(pin "2"
+			(uuid "cbd8b3e7-6b10-48e4-9001-fb221d2f4b67")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 97.79 49.53 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "726289c0-1a2b-45b4-be54-32d821e66a48")
+		(property "Reference" "U1"
+			(at 102.87 49.0219 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 102.87 51.5619 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 87.63 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 97.917 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 97.79 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "13139a66-e515-42fe-ba6a-68b6703dc395")
+		)
+		(pin "2"
+			(uuid "7b9a64c5-7035-4c93-9ef7-fccfbe561dd2")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 97.79 106.68 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "83d61e71-1e08-491f-ab92-fdbe05a93512")
+		(property "Reference" "U13"
+			(at 102.87 106.1719 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 102.87 108.7119 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 87.63 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 97.917 104.394 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 97.79 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3efc4f58-d2c3-4cd7-bd5c-5f6263c19510")
+		)
+		(pin "2"
+			(uuid "7b9cd068-6b27-4034-8f6d-69e2bd6829df")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 97.79 86.36 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "867009a7-f787-42eb-87d3-bebbea0a4829")
+		(property "Reference" "U9"
+			(at 102.87 85.8519 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 102.87 88.3919 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 87.63 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 97.917 84.074 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 97.79 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c77b6f4c-dfcf-4929-a7d3-83afd15509c2")
+		)
+		(pin "2"
+			(uuid "c2394c6b-24ee-4924-8475-565e1022de2b")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 85.09 31.75 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9010c9e6-eb26-430e-b418-5cd1f4fc0500")
+		(property "Reference" "U30"
+			(at 90.17 31.2419 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 90.17 33.7819 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 74.93 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 85.217 29.464 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 85.09 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 85.09 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "086bf2bc-14be-42aa-8041-6199ae0d5886")
+		)
+		(pin "2"
+			(uuid "5d5f9c45-1b43-4f44-b3b7-5a47d1a7a24f")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 97.79 31.75 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "91f8fb7d-4257-4574-9160-8f5598c25ee4")
+		(property "Reference" "U29"
+			(at 102.87 31.2419 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 102.87 33.7819 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 87.63 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 97.917 29.464 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 97.79 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10c7eb58-001d-49bf-8b40-ee7497961a6c")
+		)
+		(pin "2"
+			(uuid "d7518409-31c4-4e80-94dd-b1b97f95b1a5")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:SM02B-GHS-TB(LF)(SN)")
+		(at 167.64 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a8641cbf-f4ed-4d4a-901f-65e7159c9447")
+		(property "Reference" "U33"
+			(at 176.53 30.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SM02B-GHS-TB(LF)(SN)"
+			(at 176.53 33.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:CONN-SMD_SM02B-GHS-TB-LF-SN"
+			(at 167.64 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/SM02B-GHS-TB%28LF%29%28SN%29/207058.html"
+			(at 165.354 32.893 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 167.64 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C189893"
+			(at 167.64 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "0dd2e72e-6164-4528-8bc1-23db88d72501")
+		)
+		(pin "3"
+			(uuid "d905bf2c-9300-4274-8e8e-50595960596d")
+		)
+		(pin "2"
+			(uuid "5ffa1b1e-8dfe-47fb-8124-ca2ab3fe5e0e")
+		)
+		(pin "1"
+			(uuid "9bb36cfd-14ac-431f-85e6-252076b9e319")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 73.66 31.75 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a9b9fc40-4416-4fb5-be69-0e5e17e8f34f")
+		(property "Reference" "U31"
+			(at 78.74 31.2419 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 78.74 33.7819 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 63.5 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 73.787 29.464 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 73.66 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "184fe1c4-2cc0-4fb1-9eaf-dce95830a165")
+		)
+		(pin "2"
+			(uuid "7b43c43a-88b7-43de-ab10-c25d878c01b6")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 85.09 144.78 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac235f5c-4289-4c72-800e-b63b33c2f409")
+		(property "Reference" "U22"
+			(at 90.17 144.2719 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 90.17 146.8119 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 74.93 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 85.217 142.494 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 85.09 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 85.09 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a97e038-5a80-41d8-a60d-c8982379f1eb")
+		)
+		(pin "2"
+			(uuid "8d5322bf-b65c-4d0b-9780-adbaa8ee9373")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 85.09 86.36 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b1c29dc6-5aa2-415f-83ec-533913c00473")
+		(property "Reference" "U10"
+			(at 90.17 85.8519 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 90.17 88.3919 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 74.93 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 85.217 84.074 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 85.09 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 85.09 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54978a0c-ec07-4ebd-b2ae-1d870b409c61")
+		)
+		(pin "2"
+			(uuid "d750fa16-b64d-46d6-83e8-5a4b273fc60c")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 97.79 162.56 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b22e52ab-f892-490d-8ce0-d7e29232ac30")
+		(property "Reference" "U25"
+			(at 102.87 162.0519 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 102.87 164.5919 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 87.63 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 97.917 160.274 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 97.79 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "80333269-04d3-4389-a2b2-8a5e0827ad0b")
+		)
+		(pin "2"
+			(uuid "9cd5caf6-88cc-477d-bce3-7764e8c7c51d")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 73.66 67.31 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b805ad0c-4d87-4e4d-86f0-bc0cc56b20ff")
+		(property "Reference" "U7"
+			(at 78.74 66.8019 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 78.74 69.3419 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 63.5 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 73.787 65.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 73.66 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e3b8675-fd18-46a8-b5e5-b670480d962f")
+		)
+		(pin "2"
+			(uuid "d328aef5-90b1-4519-aea7-48753d1de921")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 62.23 67.31 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bfd358cc-eb1b-4517-a862-7388ea669284")
+		(property "Reference" "U8"
+			(at 67.31 66.8019 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 67.31 69.3419 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 52.07 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 62.357 65.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 62.23 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e1c34d6-e19c-4402-ad14-e1653dde3aa3")
+		)
+		(pin "2"
+			(uuid "b7507e03-4b40-4464-b67d-0616a699ae1f")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 62.23 86.36 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c17ca58a-d197-4914-bbb1-565dfa9ad9ed")
+		(property "Reference" "U12"
+			(at 67.31 85.8519 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 67.31 88.3919 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 52.07 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 62.357 84.074 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 62.23 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c537d5dc-1840-4efd-98c8-3f4802c3ad5f")
+		)
+		(pin "2"
+			(uuid "bf91c870-bbd4-483f-9b69-d41e59577318")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 73.66 86.36 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c9f383de-33e0-4156-9ee9-bb7ed4c55124")
+		(property "Reference" "U11"
+			(at 78.74 85.8519 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 78.74 88.3919 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 63.5 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 73.787 84.074 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 73.66 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b26ae69b-a29b-4972-8631-773e22f12e23")
+		)
+		(pin "2"
+			(uuid "d25c4727-e0e3-4e09-847e-12bc77058663")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 85.09 67.31 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc6394a5-7539-4201-8920-57b19165e893")
+		(property "Reference" "U6"
+			(at 90.17 66.8019 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 90.17 69.3419 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 74.93 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 85.217 65.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 85.09 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 85.09 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e41b0fa-7e5d-4134-a7c7-f3b006fbab16")
+		)
+		(pin "2"
+			(uuid "53c686a8-74d7-43b1-93c3-18b39312ceae")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 85.09 49.53 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d4c3255f-a658-4f96-a620-ceff7eaa945d")
+		(property "Reference" "U2"
+			(at 90.17 49.0219 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 90.17 51.5619 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 74.93 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 85.217 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 85.09 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 85.09 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9bb94568-897a-47ec-ac38-7fa0fbaea12f")
+		)
+		(pin "2"
+			(uuid "d82165e2-c9b7-4f69-a001-a120a7361244")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 62.23 125.73 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e68155f8-0b06-40e6-8817-2f89977a3d7a")
+		(property "Reference" "U20"
+			(at 67.31 125.2219 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 67.31 127.7619 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 52.07 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 62.357 123.444 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 62.23 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "504522e1-74c2-4a21-89fa-0de1f277cc5a")
+		)
+		(pin "2"
+			(uuid "8030d1dd-5646-4f07-8b9d-a9038f0c843d")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 97.79 67.31 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eac76490-3efb-424e-be4c-2dc156e77fff")
+		(property "Reference" "U5"
+			(at 102.87 66.8019 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 102.87 69.3419 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 87.63 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 97.917 65.024 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 97.79 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6f2157f7-6f27-446e-81fc-cf22d17e5726")
+		)
+		(pin "2"
+			(uuid "9437496f-3819-406c-941b-fa0e43f8d294")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 97.79 144.78 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec263dc9-65a9-4a5f-8c06-ac4856748065")
+		(property "Reference" "U21"
+			(at 102.87 144.2719 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 102.87 146.8119 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 87.63 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 97.917 142.494 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 97.79 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "803c1b64-34f3-404d-91fb-c5fd143e08a8")
+		)
+		(pin "2"
+			(uuid "3d294cb7-9d1f-48da-88e6-583472dc445c")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 73.66 49.53 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec5dfb7a-967f-42c9-8942-d53fed06299a")
+		(property "Reference" "U3"
+			(at 78.74 49.0219 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 78.74 51.5619 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 63.5 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 73.787 47.244 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 73.66 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f2f239d-ad1a-4ca1-8781-d9eb26c6ea0a")
+		)
+		(pin "2"
+			(uuid "6424c3ba-3382-4fee-a21d-ce56e9b4600a")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lamp:GW_JTLPS1_EM-KKLL-XX57-1")
+		(at 73.66 106.68 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ef353c43-3153-4ab0-bf7e-067faff644d1")
+		(property "Reference" "U15"
+			(at 78.74 106.1719 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GW_JTLPS1_EM-KKLL-XX57-1"
+			(at 78.74 108.7119 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1"
+			(at 63.5 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html"
+			(at 73.787 104.394 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5220765"
+			(at 73.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72745a67-ed59-4f58-a86b-b69e0a8a8f84")
+		)
+		(pin "2"
+			(uuid "d193d51e-4526-4eec-a9a1-934192354338")
+		)
+		(instances
+			(project "lamp"
+				(path "/1880d069-ac73-4bbf-9667-84c44c603bcd"
+					(reference "U15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

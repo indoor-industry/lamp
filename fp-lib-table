@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "lamp") (type "KiCad") (uri "${KIPRJMOD}/lamp.pretty") (options "") (descr ""))
+	(lib (name "lamp_library") (type "KiCad") (uri "${KIPRJMOD}/component_models/lamp_library.pretty") (options "") (descr ""))
+)

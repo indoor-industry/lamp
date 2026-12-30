@@ -1,0 +1,2523 @@
+(export
+	(version "E")
+	(design
+		(source "/home/mario/Documents/lamp/lamp.kicad_sch")
+		(date "2026-12-20T05:07:42")
+		(tool "Eeschema 10.0.8-10.0.8~ubuntu24.04.1")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "lamp.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "D1")
+			(value "SMBJ40A-C114003")
+			(footprint "lamp_library:SMB_L4.6-W3.6-LS5.3-RD")
+			(datasheet "https://item.szlcsc.com/datasheet/SMBJ40A-C114003/115242.html")
+			(fields
+				(field
+					(name "LCSC") "C114003")
+				(field
+					(name "Footprint") "lamp_library:SMB_L4.6-W3.6-LS5.3-RD")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/SMBJ40A-C114003/115242.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "SMBJ40A-C114003")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C114003")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C114003")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "703d3090-4939-4c70-910f-733ecd1ace78")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "2060-452/998-404")
+			(footprint "lamp_library:CONN-SMD_2060-452")
+			(datasheet "https://item.szlcsc.com/datasheet/2060-452%2F998-404/2901156.html")
+			(fields
+				(field
+					(name "LCSC") "C2765055")
+				(field
+					(name "Footprint") "lamp_library:CONN-SMD_2060-452")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/2060-452%2F998-404/2901156.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "2060-452/998-404")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C2765055")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C2765055")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8c15ed4f-cd0c-41a3-8248-efc47904d222")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "726289c0-1a2b-45b4-be54-32d821e66a48")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d4c3255f-a658-4f96-a620-ceff7eaa945d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ec5dfb7a-967f-42c9-8942-d53fed06299a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U4")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2a7c0301-dcb1-42e3-b0db-6117bd18849c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U5")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "eac76490-3efb-424e-be4c-2dc156e77fff")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U6")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cc6394a5-7539-4201-8920-57b19165e893")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U7")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b805ad0c-4d87-4e4d-86f0-bc0cc56b20ff")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U8")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bfd358cc-eb1b-4517-a862-7388ea669284")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U9")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "867009a7-f787-42eb-87d3-bebbea0a4829")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U10")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b1c29dc6-5aa2-415f-83ec-533913c00473")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U11")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c9f383de-33e0-4156-9ee9-bb7ed4c55124")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U12")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c17ca58a-d197-4914-bbb1-565dfa9ad9ed")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U13")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "83d61e71-1e08-491f-ab92-fdbe05a93512")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U14")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0d4aa33d-6ea4-40c0-b1bb-f9d32ca9c635")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U15")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ef353c43-3153-4ab0-bf7e-067faff644d1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U16")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4d4c1126-7d4a-4065-9bc3-dbaad8976351")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U17")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "627a66f5-015e-4482-abb8-51a1deb1d6f1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U18")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4153bba9-4964-4b2c-9cc6-17adcb035533")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U19")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0fda2975-53cf-4067-b390-d14c27211d28")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U20")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e68155f8-0b06-40e6-8817-2f89977a3d7a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U21")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ec263dc9-65a9-4a5f-8c06-ac4856748065")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U22")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ac235f5c-4289-4c72-800e-b63b33c2f409")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U23")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "25c16e0d-be19-44f8-ab68-9ee7f0f76ee4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U24")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "68576572-9dbb-4d4e-8622-866d6cfda768")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U25")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b22e52ab-f892-490d-8ce0-d7e29232ac30")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U26")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "719c6d67-1020-4bbc-a400-fe957083e476")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U27")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6ff42ab2-8c4c-41d0-9c02-b220abef846b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U28")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "01eb54cf-21eb-4fed-acae-81d50907f3d3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U29")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "91f8fb7d-4257-4574-9160-8f5598c25ee4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U30")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9010c9e6-eb26-430e-b418-5cd1f4fc0500")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U31")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a9b9fc40-4416-4fb5-be69-0e5e17e8f34f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U32")
+			(value "GW_JTLPS1_EM-KKLL-XX57-1")
+			(footprint "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+			(datasheet "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "LCSC") "C5220765")
+				(field
+					(name "Footprint") "lamp_library:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "lamp")
+				(part "GW_JTLPS1_EM-KKLL-XX57-1")
+				(description "")
+			)
+			(property
+				(name "LCSC")
+				(value "C5220765")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "lamp.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C5220765")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "663c5160-3756-408c-afd5-c55971005043")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "lamp")
+			(part "2060-452/998-404")
+			(docs "https://item.szlcsc.com/datasheet/2060-452%2F998-404/2901156.html")
+			(fields
+				(field
+					(name "Reference") "J1")
+				(field
+					(name "Value") "2060-452/998-404")
+				(field
+					(name "Footprint") "lamp_library:CONN-SMD_2060-452")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/2060-452%2F998-404/2901156.html")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "LCSC") "C2765055")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "lamp")
+			(part "GW_JTLPS1_EM-KKLL-XX57-1")
+			(docs "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "GW_JTLPS1_EM-KKLL-XX57-1")
+				(field
+					(name "Footprint") "footprint:LED-SMD_L3.5-W2.8_GWJTLPS1.EM-KLLL-XX55-1")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/GW%20JTLPS1.EM-KKLL-XX57-1/5917020.html")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "LCSC") "C5220765")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "C")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "lamp")
+			(part "SMBJ40A-C114003")
+			(docs "https://item.szlcsc.com/datasheet/SMBJ40A-C114003/115242.html")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "SMBJ40A-C114003")
+				(field
+					(name "Footprint") "footprint:SMB_L4.6-W3.6-LS5.3-RD")
+				(field
+					(name "Datasheet") "https://item.szlcsc.com/datasheet/SMBJ40A-C114003/115242.html")
+				(field
+					(name "Description")
+				)
+				(field
+					(name "LCSC") "C114003")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "C")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "unspecified")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "lamp")
+			(uri "${KIPRJMOD}/component_models/lamp.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "Net-(D1-A)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U25")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U26")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U27")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U28")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "2")
+			(name "Net-(D1-C)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "C_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U29")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U30")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U31")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U32")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "3")
+			(name "Net-(U1-A)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U29")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U30")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U31")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U32")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U4")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "4")
+			(name "Net-(U1-C)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U4")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U5")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U6")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U7")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U8")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "5")
+			(name "Net-(U10-A)")
+			(class "Default")
+			(node
+				(ref "U10")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U11")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U12")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U5")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U6")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U7")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U8")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U9")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "6")
+			(name "Net-(U10-C)")
+			(class "Default")
+			(node
+				(ref "U10")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U11")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U12")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U13")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U14")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U15")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U16")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U9")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "7")
+			(name "Net-(U13-C)")
+			(class "Default")
+			(node
+				(ref "U13")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U14")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U15")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U16")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U17")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U18")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U19")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U20")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "8")
+			(name "Net-(U17-C)")
+			(class "Default")
+			(node
+				(ref "U17")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U18")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U19")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U20")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U21")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U22")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U23")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U24")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+		)
+		(net
+			(code "9")
+			(name "Net-(U21-C)")
+			(class "Default")
+			(node
+				(ref "U21")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U22")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U23")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U24")
+				(pin "2")
+				(pinfunction "C_2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U25")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U26")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U27")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "U28")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "unspecified")
+			)
+		)
+	)
+)
